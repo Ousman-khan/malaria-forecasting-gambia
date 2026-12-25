@@ -1,5 +1,7 @@
 # District-level malaria forecasting in The Gambia
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25635361.svg)](https://doi.org/10.5281/zenodo.25635361)
+
 This repository contains the Python notebooks for a study of monthly reported malaria cases across 41 HMIS health districts in The Gambia from January 2013 to December 2021. The analysis compares linear regression, support vector regression, random forest and gradient boosting with a seasonal naïve benchmark.
 
 **To test the code without study data**, run [Notebook 00](notebooks/00_synthetic_smoke_test.ipynb) using the included synthetic dataset. **To reproduce the study analyses**, follow the [full workflow](#full-analysis) with authorised access to the study inputs.
