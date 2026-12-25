@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the associated study."
+title: "District-Level Malaria Forecasting in The Gambia: Analysis Code"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: Khan
+    given-names: Ousman
+  - family-names: Ajadi
+    given-names: Jimoh Olawale
+  - family-names: Hossain
+    given-names: M. Pear
+  - family-names: Sawlam
+    given-names: Zaid
+license: MIT
+abstract: >-
+  Python notebooks for the study "District-Level Malaria Forecasting Using
+  Machine Learning to Support Early Warning Systems in The Gambia".
+  The software evaluates monthly forecasts of reported malaria cases across
+  41 health districts using expanding-window temporal validation. It compares
+  four regression models with a seasonal naïve benchmark and examines forecast
+  horizons, predictor contributions and uncertainty. A separate synthetic
+  dataset supports software testing without access to the study records.
+keywords:
+  - malaria
+  - The Gambia
+  - machine learning
+  - time series forecasting
+  - temporal validation
+  - disease surveillance

@@ -1,0 +1,26 @@
+# Only explicitly listed repository files are tracked.
+*
+!/.gitignore
+!/README.md
+!/CITATION.cff
+!/LICENSE
+!/requirements.txt
+!/environment.yml
+!/docs/
+!/docs/*.md
+!/notebooks/
+!/notebooks/01_malaria_data_preparation_and_feature_engineering.ipynb
+!/notebooks/02_malaria_descriptive_analysis.ipynb
+!/notebooks/03_malaria_study_area_mapping.ipynb
+!/notebooks/04_malaria_model_development_and_validation.ipynb
+!/notebooks/05_malaria_performance_and_uncertainty.ipynb
+!/notebooks/06_malaria_forecast_horizons_and_predictor_contribution.ipynb
+!/notebooks/07_malaria_target_transformation_and_forecast_robustness.ipynb
+!/notebooks/08_malaria_publication_figures_and_tables.ipynb
+!/notebooks/00_synthetic_smoke_test.ipynb
+!/scripts/
+!/scripts/generate_synthetic_data.py
+!/Data/
+!/Data/Synthetic/
+!/Data/Synthetic/README.md
+!/Data/Synthetic/synthetic_malaria.csv

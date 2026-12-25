@@ -1,0 +1,23 @@
+# Malaria forecasting in The Gambia | Notebooks 01–08
+# Recorded environment: Python 3.9.7
+
+# Numerical analysis and modelling
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.13.1
+scikit-learn==1.6.1
+joblib==1.4.2
+threadpoolctl==3.5.0
+
+# Figures and geographic data
+matplotlib==3.4.3
+geopandas==1.0.1
+shapely==2.0.6
+pyproj==3.6.1
+fiona==1.10.1
+pyogrio==0.10.0
+
+# Jupyter environment
+ipython==7.29.0
+notebook==6.4.5
+ipykernel==6.4.1
